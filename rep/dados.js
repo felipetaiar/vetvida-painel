@@ -7,4 +7,4 @@ var ANO_REF = 2026;
 var MES_NOME = "Dezembro";
 var MES_ANT = "Novembro";
 var LABS_LIST = ["DECHRA", "HOMEOPET", "VANSIL", "LABYES", "BIOGENESIS BAGÓ"];
-var SINCRONIZADO_EM = "11/12/2026 16:00";
+var SINCRONIZADO_EM = "11/12/2026 16:30";
